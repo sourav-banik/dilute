@@ -1,0 +1,41 @@
+# Typography and slate sidebar from andfanilo/streamlit-echarts-demo.
+[theme]
+font = "'Work Sans':https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap"
+baseRadius = "12px"
+baseFontSize = 15
+buttonRadius = "12px"
+paddingTop = "1rem"
+paddingBottom = "3rem"
+headingFontSizes = ["32px", "24px", "18px", "17px", "15px", "14px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 600
+
+[theme.light]
+primaryColor = "#4359C5"
+textColor = "#1E293B"
+secondaryBackgroundColor = "#F1F5F9"
+borderColor = "#DCE3EC"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#334155"
+chartCategoricalColors = ["#5068D8", "#089681", "#D67A26", "#9462C9", "#D84965"]
+
+[theme.dark]
+primaryColor = "#5265D2"
+backgroundColor = "#111827"
+secondaryBackgroundColor = "#253449"
+textColor = "#F1F5F9"
+borderColor = "#41516A"
+chartCategoricalColors = ["#8FA6FF", "#54D8BC", "#FFB464", "#C99AFF", "#FF8DA1"]
+
+[theme.sidebar]
+backgroundColor = "#1e293b"
+textColor = "#f1f5f9"
+secondaryBackgroundColor = "#334155"
+codeBackgroundColor = "#334155"
+codeTextColor = "#f1f5f9"
+primaryColor = "#5265D2"
+linkColor = "#B8CCFF"
+borderColor = "#52647B"
+paddingTop = "0.25rem"
+paddingBottom = "1rem"

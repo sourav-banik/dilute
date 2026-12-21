@@ -1,0 +1,12 @@
+scenario,portfolio,analysis_date,eligible_tickers,company_cap_pct,cash_budget_usd,expected_status_or_error,required_cash_usd,minimum_sales_usd,stress_cash_usd
+Budget shortfall,broad-market.csv,2025-03-31,SCHM SPMD,6,2000,insufficient_cash,2637.99,504.82,5013.93
+Already diversified,dividends.csv,2025-03-31,SCHM SPMD,10,0,feasible,0,0,0
+Enough cash,broad-market.csv,2025-03-31,SCHM SPMD,6,3000,feasible,2637.99,0,5013.93
+Sell with no new cash,overlap.csv,2025-03-31,SCHM SPMD,7.5,0,insufficient_cash,3823.49,1953.67,6380.84
+Shared technology holdings,technology.csv,2025-03-31,IVV SCHM IWD,8,5000,insufficient_cash,9833.64,1981.16,13483.03
+No feasible trades,technology.csv,2025-03-31,XLK SMH,5,3000,impossible_limit,,,
+Rally protection,broad-market.csv,2025-03-31,SCHM SPMD,8,1000,feasible,0,0,1222.53
+Combine repeated lots,repeated-lots.csv,2025-03-31,SPMD,5,500,feasible,0,0,828.23
+Negative holding,negative-value.csv,2025-03-31,SPMD,10,0,value_usd cannot be negative,,,
+Unknown ticker,unknown-ticker.csv,2025-03-31,SCHM,10,0,No eligible filing,,,
+Excluded ETF,inspection-only.csv,2025-03-31,SCHM,10,2000,ambiguous_ticker_mapping,,,

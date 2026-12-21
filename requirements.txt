@@ -1,0 +1,6 @@
+pandas
+numpy
+duckdb
+scipy
+scikit-learn
+streamlit>=1.68
